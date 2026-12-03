@@ -1,0 +1,180 @@
+
+---
+
+#### File 2: `about.html` (La pagina *"Beyond The Surface"*)
+Salva questo secondo codice come **`about.html`**:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beyond The Surface — Rosaria Scialpi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --coral: #EC5D3B;
+      --yellow: #F6DF78;
+      --black: #0D0D0D;
+      --white: #FFFFFF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: linear-gradient(180deg, #EC5D3B 0%, #F18B4E 55%, #F6DF78 100%);
+      color: var(--white);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* HEADER */
+    header {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 28px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      color: var(--black);
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.35rem;
+      letter-spacing: -0.02em;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    nav a.active-link {
+      text-decoration: underline;
+      text-underline-offset: 6px;
+      font-weight: 700;
+    }
+    .lang-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+    }
+
+    /* MAIN CONTENT */
+    main {
+      flex: 1;
+      max-width: 1140px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 50px 32px 100px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      align-items: center;
+      gap: 56px;
+    }
+    .about-text h1 {
+      font-size: clamp(2.3rem, 4.5vw, 3.6rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+    .about-text .kicker {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 32px;
+      color: rgba(255, 255, 255, 0.95);
+    }
+    .about-text p {
+      font-size: 1.03rem;
+      margin-bottom: 20px;
+      color: rgba(255, 255, 255, 0.96);
+    }
+    .about-text em {
+      font-style: italic;
+    }
+    .about-photo {
+      display: flex;
+      justify-content: center;
+    }
+    .about-photo img {
+      width: 100%;
+      max-width: 390px;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: var(--black);
+      color: var(--white);
+      padding: 160px 24px 36px;
+      text-align: center;
+    }
+    footer .footer-tagline {
+      font-size: clamp(1.9rem, 4.2vw, 3.4rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    @media (max-width: 900px) {
+      main { grid-template-columns: 1fr; text-align: left; }
+      .about-photo { order: -1; }
+      .about-photo img { max-width: 280px; }
+    }
+    @media (max-width: 540px) {
+      header { justify-content: center; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <a href="index.html" class="brand">Rosaria Scialpi - Essayist &amp; Reporter</a>
+    <nav>
+      <a href="about.html" class="active-link">Something you need to know</a>
+      <a href="contact.html">Contact me</a>
+      <span class="lang-badge">🌐 English</span>
+    </nav>
+  </header>
+
+  <!-- ABOUT EXPANDED -->
+  <main>
+    <div class="about-text">
+      <h1>Beyond The Surface</h1>
+      <div class="kicker">of a Made in Italy Zillennial</div>
+
+      <p>I am Rosaria Scialpi, a philologist, essayist, and investigative reporter from Southern Italy. My work lives at the intersection of journalism, literature, and cultural inquiry, driven by a desire to look beyond mainstream narratives and uncover what history and the news often leave behind.</p>
+
+      <p>My background is rooted in on-the-ground journalism. I have spent years covering cultural shifts and complex environmental crises in Southern Italy for the investigative newspaper <em>Il Tacco d’Italia</em>, bringing a critical, humanistic eye to pressing social issues.</p>
+
+      <p>This same commitment to challenging the canon shapes my research and audio work. I previously taught Women’s History, focusing on recovering marginalized women’s histories. Today, I continue that exploration as the creator and host of <em>Mitopedia</em>, a podcast dedicated to the lesser-known, non-canonical versions of classical myths and Mediterranean folklore.</p>
+
+      <p>Alongside my reporting and cross-media projects, I work as a literary critic and editor of non-fiction books, and I have published two award-winning volumes of poetry: <em>Lembi di verità</em> (2022) and <em>La faglia empirea</em> (2024).</p>
+    </div>
+
+    <div class="about-photo">
+      <img src="about-color.jpg" alt="Rosaria Scialpi" />
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-tagline">Unpacking reality, one story at a time</div>
+  </footer>
+
+</body>
+</html>
